@@ -1,0 +1,617 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kushal's - Fashion & Silver Jewelry | BIS Hallmarked</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'kushal-gold': '#D4AF37',
+                        'kushal-silver': '#C0C0C0',
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .hero-banner {
+            background: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.1));
+        }
+        .product-card:hover {
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+        .collection-card {
+            transition: transform 0.3s ease;
+        }
+        .collection-card:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-white">
+    <!-- Top Banner -->
+    <div class="bg-gradient-to-r from-kushal-gold to-yellow-500 text-white text-center py-2 text-sm">
+        <div class="container mx-auto px-4">
+            <span class="font-medium">Free Shipping Anywhere in India for orders above Rs 499</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <!-- Top Header -->
+            <div class="flex justify-between items-center py-2 text-sm border-b">
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="flex items-center text-gray-600 hover:text-kushal-gold">
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        Locate Stores
+                    </a>
+                    <a href="#" class="flex items-center text-gray-600 hover:text-kushal-gold">
+                        <i class="fas fa-undo mr-2"></i>
+                        Returns Center
+                    </a>
+                </div>
+                <div class="flex items-center space-x-2 text-gray-600">
+                    <span class="font-semibold text-kushal-gold">100 Stores</span>
+                    <span>In India</span>
+                </div>
+            </div>
+
+            <!-- Main Header -->
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-kushal-gold">Kushal's</h1>
+                    <span class="text-xs text-gray-500 ml-2">RETAIL PVT LTD.</span>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <div class="relative group">
+                        <a href="#" class="text-gray-800 hover:text-kushal-gold font-medium">Occasions</a>
+                    </div>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-800 hover:text-kushal-gold font-medium">Design</a>
+                    </div>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-800 hover:text-kushal-gold font-medium">Products</a>
+                    </div>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-800 hover:text-kushal-gold font-medium">For You</a>
+                    </div>
+                </nav>
+
+                <!-- Right Side -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-600 hover:text-kushal-gold">
+                        <i class="fas fa-search text-lg"></i>
+                    </button>
+                    <button class="text-gray-600 hover:text-kushal-gold">
+                        <i class="fas fa-heart text-lg"></i>
+                    </button>
+                    <button class="text-gray-600 hover:text-kushal-gold">
+                        <i class="fas fa-user text-lg"></i>
+                    </button>
+                    <button class="text-gray-600 hover:text-kushal-gold">
+                        <i class="fas fa-shopping-bag text-lg"></i>
+                    </button>
+                    <button class="lg:hidden text-gray-600 hover:text-kushal-gold">
+                        <i class="fas fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banners -->
+    <section class="relative">
+        <div class="carousel">
+            <!-- A festive jewelry collection featuring traditional Indian ornaments -->
+            <div class="relative h-96 lg:h-[500px] bg-cover bg-center hero-banner" style="background-image: url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=500');">
+                <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                <div class="absolute inset-0 flex items-center justify-center text-center text-white">
+                    <div class="max-w-2xl px-4">
+                        <h2 class="text-3xl lg:text-5xl font-bold mb-4">Varamahalakshmi Jewellery</h2>
+                        <p class="text-lg lg:text-xl mb-6 opacity-90">Celebrate with divine elegance</p>
+                        <button class="bg-kushal-gold hover:bg-yellow-600 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
+                            Explore Collection
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-kushal-gold rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">20 Lakh+</h3>
+                    <p class="text-gray-600">Happy Customers</p>
+                    <p class="text-sm text-gray-500 mt-2">We're India's largest fashion & silver jewelry brand</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-kushal-silver rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-certificate text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">BIS Hallmark</h3>
+                    <p class="text-gray-600">Certified</p>
+                    <p class="text-sm text-gray-500 mt-2">Trust in the purity of our 92.5 Silver</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-undo-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">15 Day Free</h3>
+                    <p class="text-gray-600">Returns</p>
+                    <p class="text-sm text-gray-500 mt-2">Shop confidently with our hassle-free return policy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Everyday Elevated collection with modern jewelry pieces -->
+                <div class="collection-card relative rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Everyday Elevated Collection" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Everyday Elevated</h3>
+                        <p class="text-sm opacity-90 mb-3">Transform Your Daily Looks</p>
+                        <button class="text-kushal-gold font-semibold hover:text-yellow-300">Explore →</button>
+                    </div>
+                </div>
+
+                <!-- Sterling silver jewelry collection with elegant pieces -->
+                <div class="collection-card relative rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Sterling Silver Collection" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">92.5 Sterling Silver</h3>
+                        <p class="text-sm opacity-90 mb-3">Ultimate luxury and style</p>
+                        <button class="text-kushal-gold font-semibold hover:text-yellow-300">Explore →</button>
+                    </div>
+                </div>
+
+                <!-- Bridal jewelry collection with traditional Indian wedding ornaments -->
+                <div class="collection-card relative rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Bridal Collection" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Bridal Trousseau</h3>
+                        <p class="text-sm opacity-90 mb-3">Celebrate New Beginnings in Style</p>
+                        <button class="text-kushal-gold font-semibold hover:text-yellow-300">Explore →</button>
+                    </div>
+                </div>
+
+                <!-- Celebration jewelry collection with festive ornaments -->
+                <div class="collection-card relative rounded-2xl overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Celebration Collection" class="w-full h-80 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">Celebration Jewellery</h3>
+                        <p class="text-sm opacity-90 mb-3">For Your Exceptional Celebrations</p>
+                        <button class="text-kushal-gold font-semibold hover:text-yellow-300">Explore →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Collections -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Antique Collection -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Antique Collections</h3>
+                        <p class="text-gray-600">Time-worn, lustrous elegance</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Traditional antique earrings with intricate patterns -->
+                        <div class="text-center">
+                            <img src="https://pixabay.com/get/gcfe1eb0211bacbc51de1c5c4d3e894afe907bb57868aa5f2c10b4819fbec8f6c1abec2056cbb857f7162d8ad0b1d6bec08732c19fc5b048db1f22a5cd2652c34_1280.jpg" alt="Antique Earrings" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Earrings</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Vintage antique necklaces with detailed craftsmanship -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Antique Necklaces" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Necklaces</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Ornate antique bangles with traditional designs -->
+                        <div class="text-center">
+                            <img src="https://pixabay.com/get/ge03a45eac7029f6862ccad34496a836b23311d5381fb6179e00fe7c69ea463d7c21449ca63830c9cdd727ea8a09f826dc021cb6c516b5b4492241f26a2a8a496_1280.jpg" alt="Antique Bangles" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Bangles</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Traditional antique belts with ethnic patterns -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Antique Belts" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Belts</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kundan Collection -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Kundan Collections</h3>
+                        <p class="text-gray-600">Traditional, opulent gemstone setting</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Kundan earrings with colorful gemstones -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Kundan Earrings" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Earrings</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Elaborate Kundan necklaces with precious stones -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Kundan Necklaces" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Necklaces</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Ornate Kundan bangles with gemstone inlay -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Kundan Bangles" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Bangles</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Traditional Kundan maang tikka with intricate design -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Kundan Maang Tikka" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Maang Tikka</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zircon Collection -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Zircon Collections</h3>
+                        <p class="text-gray-600">Ancient gem, modern shine</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Sparkling zircon earrings with brilliant cut stones -->
+                        <div class="text-center">
+                            <img src="https://pixabay.com/get/gd7914f7e1fdac215a09d33b39b7014a728939d698a3fd477378b196f3d64bc1185f420fd9e5023ea6fc9e26ca0b7552a4aa34bf54dc97ea40257d8aaac49c31e_1280.jpg" alt="Zircon Earrings" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Earrings</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Elegant zircon necklaces with brilliant sparkle -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Zircon Necklaces" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Necklaces</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Dazzling zircon bangles with crystal clarity -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Zircon Bangles" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Bangles</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                        <!-- Beautiful zircon rings with stunning clarity -->
+                        <div class="text-center">
+                            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200" alt="Zircon Rings" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-sm font-medium">Finger Ring</p>
+                            <button class="text-kushal-gold text-xs hover:text-yellow-600">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Categories -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Top Categories</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Elegant necklaces collection with various styles -->
+                <div class="text-center group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" alt="Necklaces Collection" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Necklaces</h3>
+                </div>
+
+                <!-- Traditional bangles with intricate designs -->
+                <div class="text-center group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <img src="https://pixabay.com/get/gdedf7dbba63e422db8eda64f147819ac30e889a201ce15d002bf5c04547907f67d4275bcf5ef93c91a9df9b17591dd8c609e19b14a98b43a83a8a5adf9413978_1280.jpg" alt="Bangles Collection" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Bangles</h3>
+                </div>
+
+                <!-- Beautiful earrings in various traditional styles -->
+                <div class="text-center group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <img src="https://pixabay.com/get/g46565db57168e12c5efbe6fe523bbc5c3fde9f81c3c4ada3d6da3850570e6b3bb3282a0c2996b5c9a66c14919d9ca12170aadc437130c59b5bc4cc1e668aac29_1280.jpg" alt="Earrings Collection" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Earrings</h3>
+                </div>
+
+                <!-- Stunning finger rings with gemstones -->
+                <div class="text-center group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" alt="Finger Rings Collection" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900">Finger Rings</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suggested Silver Designs -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Suggested Silver Designs</h2>
+            
+            <!-- Tab Navigation -->
+            <div class="flex justify-center mb-8">
+                <div class="bg-white rounded-lg p-1 shadow-sm">
+                    <button class="px-6 py-2 rounded-md bg-kushal-gold text-white font-medium">Earrings</button>
+                    <button class="px-6 py-2 rounded-md text-gray-600 hover:text-kushal-gold font-medium">Necklaces</button>
+                    <button class="px-6 py-2 rounded-md text-gray-600 hover:text-kushal-gold font-medium">Finger Rings</button>
+                    <button class="px-6 py-2 rounded-md text-gray-600 hover:text-kushal-gold font-medium">Bracelets & Kadas</button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group">
+                    <!-- 92.5 Silver oxidised earrings with traditional design -->
+                    <div class="relative">
+                        <img src="https://pixabay.com/get/gfe652d00035704b5c641233084b1666b576f5028cf5119349ad29dc9ffd12b3cc8a75c92c6807515617b04c15470972b91962a7429c514d343e25f759b101d4f_1280.jpg" alt="92.5 Silver Earring 135715" class="w-full h-48 object-cover">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-gray-50">
+                            <i class="far fa-heart text-gray-400 hover:text-red-500"></i>
+                        </button>
+                        <div class="absolute top-3 left-3 bg-kushal-silver text-white px-2 py-1 text-xs rounded">
+                            92.5 Silver
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 text-sm mb-2">92.5 Silver Earring 135715</h3>
+                        <p class="text-lg font-bold text-gray-900">₹ 2,490</p>
+                        <button class="w-full mt-3 bg-kushal-gold hover:bg-yellow-600 text-white py-2 rounded-lg font-medium transition-colors">
+                            Quick Buy
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group">
+                    <!-- Black oxidised silver earrings with modern styling -->
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" alt="92.5 Silver Earring 140347" class="w-full h-48 object-cover">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-gray-50">
+                            <i class="far fa-heart text-gray-400 hover:text-red-500"></i>
+                        </button>
+                        <div class="absolute top-3 left-3 bg-kushal-silver text-white px-2 py-1 text-xs rounded">
+                            92.5 Silver
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 text-sm mb-2">92.5 Silver Earring 140347</h3>
+                        <p class="text-lg font-bold text-gray-900">₹ 1,240</p>
+                        <button class="w-full mt-3 bg-kushal-gold hover:bg-yellow-600 text-white py-2 rounded-lg font-medium transition-colors">
+                            Quick Buy
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group">
+                    <!-- Oxidised silver earrings with intricate patterns -->
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" alt="92.5 Silver Earring 140470" class="w-full h-48 object-cover">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-gray-50">
+                            <i class="far fa-heart text-gray-400 hover:text-red-500"></i>
+                        </button>
+                        <div class="absolute top-3 left-3 bg-kushal-silver text-white px-2 py-1 text-xs rounded">
+                            92.5 Silver
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 text-sm mb-2">92.5 Silver Earring 140470</h3>
+                        <p class="text-lg font-bold text-gray-900">₹ 2,390</p>
+                        <button class="w-full mt-3 bg-kushal-gold hover:bg-yellow-600 text-white py-2 rounded-lg font-medium transition-colors">
+                            Quick Buy
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group">
+                    <!-- Elegant 92.5 silver earrings with contemporary design -->
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" alt="92.5 Silver Earring 145004" class="w-full h-48 object-cover">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-gray-50">
+                            <i class="far fa-heart text-gray-400 hover:text-red-500"></i>
+                        </button>
+                        <div class="absolute top-3 left-3 bg-kushal-silver text-white px-2 py-1 text-xs rounded">
+                            92.5 Silver
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 text-sm mb-2">92.5 Silver Earring 145004</h3>
+                        <p class="text-lg font-bold text-gray-900">₹ 1,230</p>
+                        <button class="w-full mt-3 bg-kushal-gold hover:bg-yellow-600 text-white py-2 rounded-lg font-medium transition-colors">
+                            Quick Buy
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group">
+                    <!-- Modern 92.5 silver earrings with sleek finish -->
+                    <div class="relative">
+                        <img src="https://pixabay.com/get/gca5791e9738426cf75cc831b06edcee9187e53df4087428f6efde3e6a26177b35a06b0ae0005efda431558e3cda1b8986a04a49748c13b602cc8c7996f9e73eb_1280.jpg" alt="92.5 Silver Earring 145010" class="w-full h-48 object-cover">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-gray-50">
+                            <i class="far fa-heart text-gray-400 hover:text-red-500"></i>
+                        </button>
+                        <div class="absolute top-3 left-3 bg-kushal-silver text-white px-2 py-1 text-xs rounded">
+                            92.5 Silver
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 text-sm mb-2">92.5 Silver Earring 145010</h3>
+                        <p class="text-lg font-bold text-gray-900">₹ 1,390</p>
+                        <button class="w-full mt-3 bg-kushal-gold hover:bg-yellow-600 text-white py-2 rounded-lg font-medium transition-colors">
+                            Quick Buy
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group">
+                    <!-- Premium 92.5 silver earrings with detailed craftsmanship -->
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" alt="92.5 Silver Earring 145022" class="w-full h-48 object-cover">
+                        <button class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md hover:bg-gray-50">
+                            <i class="far fa-heart text-gray-400 hover:text-red-500"></i>
+                        </button>
+                        <div class="absolute top-3 left-3 bg-kushal-silver text-white px-2 py-1 text-xs rounded">
+                            92.5 Silver
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-900 text-sm mb-2">92.5 Silver Earring 145022</h3>
+                        <p class="text-lg font-bold text-gray-900">₹ 3,950</p>
+                        <button class="w-full mt-3 bg-kushal-gold hover:bg-yellow-600 text-white py-2 rounded-lg font-medium transition-colors">
+                            Quick Buy
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Download Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="bg-gradient-to-r from-kushal-gold to-yellow-500 rounded-3xl p-8 lg:p-12 text-center text-white">
+                <h2 class="text-3xl lg:text-4xl font-bold mb-4">Download Our App</h2>
+                <p class="text-lg opacity-90 mb-8 max-w-2xl mx-auto">Experience the complete Kushal's collection on your mobile. Shop with ease, track orders, and get exclusive app-only offers.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=60" alt="Download on App Store" class="h-12">
+                    <img src="https://images.unsplash.com/photo-1606868306217-dbf5046868d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=60" alt="Get it on Google Play" class="h-12">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-kushal-gold">Kushal's</h3>
+                    <p class="text-gray-300 mb-4">India's largest fashion & silver jewelry brand with over 20 lakh+ satisfied customers.</p>
+                    <div class="flex space-x-4">
+                        <i class="fab fa-facebook-f text-kushal-gold hover:text-yellow-300 cursor-pointer"></i>
+                        <i class="fab fa-instagram text-kushal-gold hover:text-yellow-300 cursor-pointer"></i>
+                        <i class="fab fa-twitter text-kushal-gold hover:text-yellow-300 cursor-pointer"></i>
+                        <i class="fab fa-youtube text-kushal-gold hover:text-yellow-300 cursor-pointer"></i>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-kushal-gold">About Us</a></li>
+                        <li><a href="#" class="hover:text-kushal-gold">Store Locator</a></li>
+                        <li><a href="#" class="hover:text-kushal-gold">Size Guide</a></li>
+                        <li><a href="#" class="hover:text-kushal-gold">Care Instructions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Customer Service</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-kushal-gold">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-kushal-gold">Returns & Exchanges</a></li>
+                        <li><a href="#" class="hover:text-kushal-gold">Shipping Info</a></li>
+                        <li><a href="#" class="hover:text-kushal-gold">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Newsletter</h4>
+                    <p class="text-gray-300 mb-4">Subscribe to get updates on new collections and offers.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 rounded-l-lg text-gray-900">
+                        <button class="bg-kushal-gold hover:bg-yellow-600 px-4 py-2 rounded-r-lg transition-colors">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Kushal's Retail Pvt Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        (function() {
+            // TODO: Implement wishlist functionality
+            // TODO: Implement cart management
+            // TODO: Implement product quick view
+            // TODO: Add product filtering and sorting
+            // TODO: Implement user authentication
+            // TODO: Add search functionality
+            
+            // Simple interactive elements
+            const wishlistButtons = document.querySelectorAll('.fa-heart');
+            wishlistButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.classList.toggle('far');
+                    this.classList.toggle('fas');
+                    this.classList.toggle('text-red-500');
+                });
+            });
+
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('.fa-bars');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu toggle
+                    console.log('Mobile menu clicked');
+                });
+            }
+
+            // Newsletter subscription
+            const subscribeButton = document.querySelector('button:contains("Subscribe")');
+            if (subscribeButton) {
+                subscribeButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement newsletter subscription
+                    console.log('Newsletter subscription clicked');
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
